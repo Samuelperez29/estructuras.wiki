@@ -8,5 +8,5 @@ las estructuras pueden ser naturales (creadas por la naturaleza como los esquele
 FUNCIONES DE LAS ESTRUCTURAS
 
 ¿Qué condiciones debe cumplir una estructura para que funcione bien?
-1- Soportar cargas. es la principal funcion de toda estructura ya que las fuerzas o cargas siempre estan presentes en la naturaleza: +
-'  
+1- Soportar cargas. es la principal funcion de toda estructura ya que las fuerzas o cargas siempre estan presentes en la naturaleza: 
+'   
