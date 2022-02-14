@@ -1,0 +1,1 @@
+queremos hacer una maqueta funcional Como renovar el restaurante escolar de la institucion fe y alegria aures para la mejorar el orden de entrada y Salida de los estudiantes, mejor funcionalidad, mas capacidad de personas y comodidad de las mismas 
