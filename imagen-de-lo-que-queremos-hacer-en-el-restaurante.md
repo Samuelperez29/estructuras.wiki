@@ -1,1 +1,2 @@
 ![](https://i0.wp.com/www.sanviatortunja.edu.co/wp-content/uploads/2020/08/Restaurante-Escolar-CSV-6-1.jpg?w=640&ssl=1)
+#  BIBLIOGRAFIA:https://www.google.com/search?q=imagenes+de+restaurantes+de+colegio&tbm=isch&ved=2ahUKEwiW1NzI-aX3AhWKMlkFHeRbCZ8Q2-cCegQIABAA&oq=imagenes+de+restaurantes+de+colegio&gs_lcp=CgNpbWcQAzoFCAAQgARQAFiAJmCnK2gAcAB4AIABXIgB0QOSAQIxMZgBAKABAaoBC2d3cy13aXotaW1nwAEB&sclient=img&ei=ebhhYtazC4rl5NoP5Lel-Ak&bih=667&biw=1364&rlz=1C1VIQF_esUS967US968#imgrc=0nnmtg26W0JjNM
