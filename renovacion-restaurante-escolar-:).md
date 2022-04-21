@@ -5,13 +5,7 @@ como podemos mejorar el restaurante: podemos empezar ampliando las sona de mesas
 como podemos ampliarlo
 para poder ampliar debemos quitarle espacio al parqueadero para después ampliar el restaurante
 
-
-
-
-
-
-
-integrantes: daniel david hernandez barón,alexis de jesus martines,samuel perez mena
+integrantes: Daniel David Hernández barón, Alexis de Jesús martines,samuel Pérez mena
 
 
 
